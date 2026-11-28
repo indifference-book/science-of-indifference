@@ -508,7 +508,39 @@
       <p>I'm giving it away because practical knowledge shouldn't be held hostage by corporate algorithms. However, if this book brought you clarity, peace of mind, understanding, or confidence—and you'd like to say thank you—here are the working methods to support the project and the author:</p>
 
       <div class="contact-group">
+        <div class="support-method">
+         <h4>Cryptocurrency (Direct &amp; Instant)</h4>
+           <p>The fastest way to support the project from anywhere in the world — no middlemen, no regional restrictions:</p>
 
+              <ul style="list-style: none; padding-left: 0;">
+                <li style="margin-bottom: 14px;">
+                 <strong>USDT (TRC-20 / Tron):</strong><br>
+                   <code id="addr-usdt" style="word-break: break-all; background: rgba(40,40,40,0.06); padding: 4px 8px; border-radius: 4px;">TSrVBRtpuFqKgkYLjBX5Uki3YRWmxrj4be</code>
+                 <button type="button" class="dl-btn" onclick="copyCrypto('addr-usdt', this)" style="padding: 4px 14px; font-size: 0.75em; cursor: pointer;">Copy</button>
+          </li>
+         <li style="margin-bottom: 14px;">
+        <strong>Bitcoin (BTC):</strong><br>
+        <code id="addr-btc" style="word-break: break-all; background: rgba(40,40,40,0.06); padding: 4px 8px; border-radius: 4px;">bc1qvrxuuu8wd8cthmracl86f64atumnxv9tlcew33</code>
+        <button type="button" class="dl-btn" onclick="copyCrypto('addr-btc', this)" style="padding: 4px 14px; font-size: 0.75em; cursor: pointer;">Copy</button>
+      </li>
+      <li style="margin-bottom: 14px;">
+        <strong>TON (Toncoin):</strong><br>
+        <code id="addr-ton" style="word-break: break-all; background: rgba(40,40,40,0.06); padding: 4px 8px; border-radius: 4px;">UQA2d-lkSuXJvceVl-GP7EATpy9If4NM1AOcILe5V30WCO_h</code>
+        <button type="button" class="dl-btn" onclick="copyCrypto('addr-ton', this)" style="padding: 4px 14px; font-size: 0.75em; cursor: pointer;">Copy</button>
+      </li>
+    </ul>
+
+    <script>
+    function copyCrypto(id, btn) {
+      const text = document.getElementById(id).innerText;
+      navigator.clipboard.writeText(text).then(() => {
+        const oldText = btn.innerText;
+        btn.innerText = 'Copied!';
+        setTimeout(() => { btn.innerText = oldText; }, 2000);
+      });
+    }
+    </script>
+  </div>
         <div class="support-method">
              <h4>Digital Gift Cards (Standard Method)</h4>
               <p>Purchase a digital gift card from any of the following platforms (any amount, any region) and send the redemption code to:</p>
