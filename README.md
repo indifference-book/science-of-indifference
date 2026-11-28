@@ -15,7 +15,7 @@ A unique approach to quitting smoking that allows you to smoke during the proces
 
 ### Download the Book (Free)
 
-All versions (PDF & EPUB in English, Spanish, Russian, and Chinese) are available on the [official project website](https://github.io).
+All versions (PDF & EPUB in English, Spanish, Russian, and Chinese) are available on the https://indifference-book.github.io/science-of-indifference/
 
 ---
 
@@ -26,7 +26,7 @@ If you wish to support the author:
 * **USDT (TRC-20):** `TSrVBRtpuFqKgkYLjBX5Uki3YRWmxrj4be`
 * **Bitcoin (BTC):** `bc1qvrxuuu8wd8cthmracl86f64atumnxv9tlcew33`
 * **TON (Toncoin):** `UQA2d-lkSuXJvceVl-GP7EATpy9If4NM1AOcILe5V30WCO_h`
-* **Gift Cards & Boosty:** Check instructions on the [[website] https://indifference-book.github.io/science-of-indifference/
+* **Gift Cards & Boosty:** Check instructions on the https://indifference-book.github.io/science-of-indifference/
 
 ---
 
