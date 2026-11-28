@@ -1,27 +1,33 @@
-# Science of Indifference — Landing Page
+# Science of Indifference — Quit Smoking Without Willpower
 
-Landing page for the book "Science of Indifference" by Marat Bekmurzaev.
-A calm, science-based method to quit smoking.
+**Author:** Marat Bekmurzaev  
+**Website & Downloads:** https://indifference-book.github.io/science-of-indifference/
 
-## ✨ Features
+---
 
-- Responsive design (mobile/desktop)
-- Affiliate tracking via `rev` parameter
-- Lava.top payment integration
-- Minimalist, content-first design
+### What It Is
 
-## 🚀 Deployment
+A unique approach to quitting smoking that allows you to smoke during the process without relying on willpower, strict bans, or guilt. By removing self-hatred, the habit naturally fades away out of boredom rather than struggle. 
 
-1. Upload `index.html` to your hosting
-2. Configure Lava.top product link
-3. Set up Google Sheets webhook for analytics (optional)
+*An independent study. Completely free, uncensored, and with no paywalls.*
 
-## 🔧 Tech Stack
+---
 
-- HTML5, CSS3, Vanilla JavaScript
-- No frameworks
-- Zero dependencies
+### Download the Book (Free)
 
-## © License
+All versions (PDF & EPUB in English, Spanish, Russian, and Chinese) are available on the [official project website](https://github.io).
 
-© 2025 Marat Bekmurzaev. All rights reserved.
+---
+
+### Support the Project
+
+If you wish to support the author:
+
+* **USDT (TRC-20):** `TSrVBRtpuFqKgkYLjBX5Uki3YRWmxrj4be`
+* **Bitcoin (BTC):** `bc1qvrxuuu8wd8cthmracl86f64atumnxv9tlcew33`
+* **TON (Toncoin):** `UQA2d-lkSuXJvceVl-GP7EATpy9If4NM1AOcILe5V30WCO_h`
+* **Gift Cards & Boosty:** Check instructions on the [[website] https://indifference-book.github.io/science-of-indifference/
+
+---
+
+© 2025 Marat Bekmurzaev — *Science of Indifference*
